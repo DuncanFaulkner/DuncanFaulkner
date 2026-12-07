@@ -93,11 +93,11 @@ I recently completed the Level 2 Certified Angular Program, and an MCP, MCSD, MC
 
 ## Recent GitHub Activity  
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#58](https://github.com/ngbracket/a11y-devtools/pull/58) in [ngbracket/a11y-devtools](https://github.com/ngbracket/a11y-devtools)
-2. 🎉 Merged PR [#108](https://github.com/ngbracket/ngbracket-examples/pull/108) in [ngbracket/ngbracket-examples](https://github.com/ngbracket/ngbracket-examples)
-3. 💪 Opened PR [#58](https://github.com/ngbracket/a11y-devtools/pull/58) in [ngbracket/a11y-devtools](https://github.com/ngbracket/a11y-devtools)
-4. 💪 Opened PR [#108](https://github.com/ngbracket/ngbracket-examples/pull/108) in [ngbracket/ngbracket-examples](https://github.com/ngbracket/ngbracket-examples)
-5. 💪 Opened PR [#34198](https://github.com/angular/components/pull/34198) in [angular/components](https://github.com/angular/components)
+1. 💪 Opened PR [#34232](https://github.com/angular/components/pull/34232) in [angular/components](https://github.com/angular/components)
+2. 🗣 Commented on [#31948](https://github.com/angular/components/issues/31948#issuecomment-7445469404) in [angular/components](https://github.com/angular/components)
+3. 💪 Opened PR [#72360](https://github.com/angular/angular/pull/72360) in [angular/angular](https://github.com/angular/angular)
+4. 🎉 Merged PR [#116](https://github.com/ngbracket/ngbracket-examples/pull/116) in [ngbracket/ngbracket-examples](https://github.com/ngbracket/ngbracket-examples)
+5. 💪 Opened PR [#116](https://github.com/ngbracket/ngbracket-examples/pull/116) in [ngbracket/ngbracket-examples](https://github.com/ngbracket/ngbracket-examples)
 <!--END_SECTION:activity-->
 
 <br />
