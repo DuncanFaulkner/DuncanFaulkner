@@ -93,11 +93,11 @@ I recently completed the Level 2 Certified Angular Program, and an MCP, MCSD, MC
 
 ## Recent GitHub Activity  
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#34232](https://github.com/angular/components/pull/34232) in [angular/components](https://github.com/angular/components)
-2. 🗣 Commented on [#31948](https://github.com/angular/components/issues/31948#issuecomment-7445469404) in [angular/components](https://github.com/angular/components)
-3. 💪 Opened PR [#72360](https://github.com/angular/angular/pull/72360) in [angular/angular](https://github.com/angular/angular)
-4. 🎉 Merged PR [#116](https://github.com/ngbracket/ngbracket-examples/pull/116) in [ngbracket/ngbracket-examples](https://github.com/ngbracket/ngbracket-examples)
-5. 💪 Opened PR [#116](https://github.com/ngbracket/ngbracket-examples/pull/116) in [ngbracket/ngbracket-examples](https://github.com/ngbracket/ngbracket-examples)
+1. 🎉 Merged PR [#123](https://github.com/ngbracket/ngbracket-examples/pull/123) in [ngbracket/ngbracket-examples](https://github.com/ngbracket/ngbracket-examples)
+2. 💪 Opened PR [#123](https://github.com/ngbracket/ngbracket-examples/pull/123) in [ngbracket/ngbracket-examples](https://github.com/ngbracket/ngbracket-examples)
+3. 🚀 Published release [v1.5.0](https://github.com/ngbracket/a11y-devtools-action/releases/tag/v1.5.0) in [ngbracket/a11y-devtools-action](https://github.com/ngbracket/a11y-devtools-action)
+4. 🎉 Merged PR [#13](https://github.com/ngbracket/a11y-devtools-action/pull/13) in [ngbracket/a11y-devtools-action](https://github.com/ngbracket/a11y-devtools-action)
+5. 💪 Opened PR [#13](https://github.com/ngbracket/a11y-devtools-action/pull/13) in [ngbracket/a11y-devtools-action](https://github.com/ngbracket/a11y-devtools-action)
 <!--END_SECTION:activity-->
 
 <br />
